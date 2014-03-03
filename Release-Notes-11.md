@@ -1,12 +1,11 @@
 #### 主要升级内容
-* 变更了许可证，从LGPL v3,变更为GPL v3
 * 重新组织了maven plugin的管理方式
 * 升级了maven plugin的版本
 * 升级了依赖包的版本
 
 #### 变更了许可证
 
-在Beangle 4之后，大量采用scala代码开发，采用GPL v3，会鼓励客户端代码也采用类似的协议，保持采用beangle构建的应用都是开放的。
+在Beangle 4之后，大量采用scala,D语言代码开发。
 
 #### 重新组织了maven plugin的管理方式
 
